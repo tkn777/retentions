@@ -1,4 +1,5 @@
 ### [Unreleased]
+- Add `SPONSORS.md` to thank supporters
 - Add a collapsible README table of contents and move examples to `EXAMPLES.md`, including four additional examples and release packaging
 
 ### 1.3.14 - 18.11.2026
